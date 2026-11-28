@@ -32,7 +32,10 @@ def play
     when -1
       t = Time.now
       
-      move, evaluation = minimax(board, -1)
+      move, score = minimax(board, -1)
+      
+      # Evaluation is normalized to [0, 1]
+      evaluation = (score + 1) * 0.5
       
       t = Time.now - t
       

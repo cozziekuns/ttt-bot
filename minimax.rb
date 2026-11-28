@@ -28,8 +28,5 @@ def minimax(board, turn = -1, depth = 0)
     break if score == turn
   } 
 
-  # Evaulation must be normalized to [0, 1].
-  evaluation = (best_score + 1) * 0.5
-  
-  return [best_move, evaluation]
+  return [best_move, best_score]
 end
